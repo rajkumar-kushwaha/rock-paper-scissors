@@ -38,21 +38,21 @@ function playGame() {
     const computerSelection = getComputerChoice();
 
     playRound(humanSelection, computerSelection);
-    console.log(humanSelection);
-    console.log(computerSelection);
-    console.log(
-      `Human score is ${humanScore}, computer score is ${computerScore}`,
-    );
   }
 
   if (humanScore === computerScore) {
-    console.log("Match result: Tie!");
+    console.log(
+      `Final result: Tie!, Your score: ${humanScore}, Computer score: ${computerScore}`,
+    );
   } else if (humanScore > computerScore) {
-    console.log("Match result: You won!");
+    console.log(
+      `Final result: Won!, Your score: ${humanScore}, Computer score: ${computerScore}`,
+    );
   } else {
-    console.log("Match result: You lose!");
+    console.log(
+      `Final result: Lose!, Your score: ${humanScore}, Computer score: ${computerScore}`,
+    );
   }
-  console.log(`Your score: ${humanScore}, Computer score: ${computerScore}`);
 }
 
 playGame();
